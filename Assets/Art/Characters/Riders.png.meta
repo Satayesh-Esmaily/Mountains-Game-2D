@@ -1,0 +1,164 @@
+fileFormatVersion: 2
+guid: df3184faa5a527acaa972b6a5e33536c
+TextureImporter:
+  externalObjects: {}
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: "Riders_Laleh"
+  - first:
+      213: 21300002
+    second: "Riders_Tamim"
+  - first:
+      213: 21300004
+    second: "Riders_Setara"
+  - first:
+      213: 21300006
+    second: "Riders_Omid"
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 75
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 355
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: "DefaultTexturePlatform"
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 75
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Riders_Laleh"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 631
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4937}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc6c41c5077e956753985f75a7e7daa7
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Riders_Tamim"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 631
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.490468}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d2dd21a55f676329432471170f32a3
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Riders_Setara"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.487237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c56a52d482a296bd8a9875d7d6970ab
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Riders_Omid"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 4
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.485622}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a72162e0905966891ea337e8fab88a8
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Riders_Laleh: 21300000
+      Riders_Tamim: 21300002
+      Riders_Setara: 21300004
+      Riders_Omid: 21300006
+  userData: 
+  assetBundleName: 
+  assetBundleVariant:

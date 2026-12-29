@@ -1,0 +1,164 @@
+fileFormatVersion: 2
+guid: e089ca2414b851cabdc88ed48158358a
+TextureImporter:
+  externalObjects: {}
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: "Crash_Laleh"
+  - first:
+      213: 21300002
+    second: "Crash_Tamim"
+  - first:
+      213: 21300004
+    second: "Crash_Setara"
+  - first:
+      213: 21300006
+    second: "Crash_Omid"
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 75
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 355
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: "DefaultTexturePlatform"
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 75
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Crash_Laleh"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 631
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.471082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0815bff513f10953f7f52effa0407d5
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Crash_Tamim"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 631
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.471082}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05cd7e9b26e9d591532ab96bbcbaddd1
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Crash_Setara"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.503393}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c3071030611f7fddc7a58b3a09d273d
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Crash_Omid"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 4
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.505008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b5a510fc63f21eda68ab20819f5a5e
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Crash_Laleh: 21300000
+      Crash_Tamim: 21300002
+      Crash_Setara: 21300004
+      Crash_Omid: 21300006
+  userData: 
+  assetBundleName: 
+  assetBundleVariant:

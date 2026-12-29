@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: cb0955ef21c903d552c58e1f5e2f9f15
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 32
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - "Jost"
+  fallbackFontReferences: []
+  fontRenderingMode: 0
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant:

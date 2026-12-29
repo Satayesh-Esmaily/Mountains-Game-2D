@@ -1,0 +1,164 @@
+fileFormatVersion: 2
+guid: c9490a913455f3af16c94b019e04ba6f
+TextureImporter:
+  externalObjects: {}
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: "Rest_Laleh"
+  - first:
+      213: 21300002
+    second: "Rest_Tamim"
+  - first:
+      213: 21300004
+    second: "Rest_Setara"
+  - first:
+      213: 21300006
+    second: "Rest_Omid"
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 75
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 355
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: "DefaultTexturePlatform"
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 75
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Rest_Laleh"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 631
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.450081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d757e880f370ae5ab16358b224f0ee
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Rest_Tamim"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 631
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.450081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bad4771cb4eaf62ae72b77ac2ba83c6a
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Rest_Setara"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa88419a6d0171f48127718a71b00f34
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Rest_Omid"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 4
+        width: 619
+        height: 619
+      alignment: 9
+      pivot: {x: 0.5, y: 0.44685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 516a2a997ca7dd4feab7a969d2b1848f
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Rest_Laleh: 21300000
+      Rest_Tamim: 21300002
+      Rest_Setara: 21300004
+      Rest_Omid: 21300006
+  userData: 
+  assetBundleName: 
+  assetBundleVariant:

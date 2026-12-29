@@ -1,0 +1,289 @@
+fileFormatVersion: 2
+guid: 62045d892835bc57d0e1d479917bf117
+TextureImporter:
+  externalObjects: {}
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: "Props_Pine"
+  - first:
+      213: 21300002
+    second: "Props_Cabin"
+  - first:
+      213: 21300004
+    second: "Props_Rock"
+  - first:
+      213: 21300006
+    second: "Props_Ice"
+  - first:
+      213: 21300008
+    second: "Props_Bridge"
+  - first:
+      213: 21300010
+    second: "Props_Flag"
+  - first:
+      213: 21300012
+    second: "Props_Finish"
+  - first:
+      213: 21300014
+    second: "Props_Falls"
+  - first:
+      213: 21300016
+    second: "Props_Shrub"
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 75
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 125
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: "DefaultTexturePlatform"
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 75
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Props_Pine"
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 837
+        width: 371
+        height: 417
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8d6289a689eaf908b74dc8aa278a6d0
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Cabin"
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 841
+        width: 453
+        height: 390
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 969cbb9dfd50abafa718a58db3a8fdef
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Rock"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 841
+        width: 392
+        height: 365
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8bc2ed3097efa7b22a76dd83be9be7
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Ice"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 444
+        width: 329
+        height: 375
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27270333f707b945bdd31f23cead6c85
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Bridge"
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 461
+        width: 480
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72db35958d777b7bb3e37890f0ddcf7
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Flag"
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 431
+        width: 333
+        height: 407
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78f970668921e303f334196be333370
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Finish"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 431
+        height: 417
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c50a02b7a1968691a1b49db5a5023a9
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Falls"
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 0
+        width: 399
+        height: 429
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c6bbaaad299c885ffba23a39bd46c8
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Props_Shrub"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 43
+        width: 414
+        height: 331
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f5eedc645d6d1e49634d2c0a3f5f5e
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Props_Pine: 21300000
+      Props_Cabin: 21300002
+      Props_Rock: 21300004
+      Props_Ice: 21300006
+      Props_Bridge: 21300008
+      Props_Flag: 21300010
+      Props_Finish: 21300012
+      Props_Falls: 21300014
+      Props_Shrub: 21300016
+  userData: 
+  assetBundleName: 
+  assetBundleVariant:
